@@ -1,0 +1,43 @@
+name: surimbo_restaurantes
+description: "Aplicación de reservaciones para Surimbo Restaurantes."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0' # Asegura compatibilidad con Flutter 3.16+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Gestión de estado
+  provider: ^6.1.1
+  
+  # Navegación
+  go_router: ^13.0.1
+  
+  # Base de datos local
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Inyección de dependencias <--- ¡ESTA SECCIÓN ES CLAVE!
+  get_it: ^7.6.7
+  
+  # Utilitarios
+  path_provider: ^2.1.1
+  intl: ^0.18.1 # Para formateo de fechas y horas
+  uuid: ^4.3.3 # Para generar folios únicos
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Generación de código
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
